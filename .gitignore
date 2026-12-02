@@ -1,0 +1,30 @@
+# Virtual environments & dependencies
+.venv/
+node_modules/
+*.egg-info/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Build outputs & logs
+imc-prosperity-visualizer/dist/
+runs/
+streamlit.log
+Shetty-Sir/backtester/backtests/*.log
+
+# External backtester repo & symlink
+prosperity_rust_backtester/
+datasets
+
+# Editor / OS / local backup clutter
+.vscode/
+.DS_Store
+.local_versions/
+.ipynb_checkpoints/
+Shetty-Sir/.cursor/
+
+# Generated huge text output & duplicate Round 5 CSVs (originals are in data/ROUND_5/)
+others/2/data/analysis_output.txt
+others/2/data/prices_round_5_day_*.csv
+others/2/data/trades_round_5_day_*.csv

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prosperity4bt"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "typer",
+    "jsonpickle",
+    "tqdm",
+    "dash",
+    "plotly",
+    "pandas",
+    "numpy",
+]
+
+[tool.setuptools.packages.find]
+include = ["prosperity4bt*"]
+
+[project.scripts]
+prosperity4bt = "prosperity4bt.__main__:main"
+prosperity4-analyzer = "prosperity4bt.analyzer.app:main"
